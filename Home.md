@@ -20,4 +20,4 @@ Para jugar TANTRA, necesitas una computadora con las siguientes especificaciones
 * GPU: tarjeta de video con 512 MB de RAM o mejor
 * HDD: 2GB
 
-`Copyright 2002-2019 TANTRA ONLINE | Desarrollado por Khanakat`
+`Copyright 2002-2019 Tantra Online | Desarrollado por Demetry`
